@@ -1,0 +1,19 @@
+display_name: "重大活动网络安全保障招投标商机雷达"
+display_name_en: "Major Event Cyber Security Assurance Tender Radar"
+short_description: "发现重大活动网络安全保障采购商机，核验保障标的、活动范围与时段、值守方式与平台许可及应急响应与验收条款"
+description: "查询以重大活动网络安全保障为标的的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖重大会议、赛事、展会与节庆等活动的网络安全保障服务、重保值守与监测预警、应急响应与处置、安全检查与加固、驻场保障与复盘，以及保障平台工具租赁与配套支撑。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分保障服务、保障技术支撑与工具采购、活动总包中的保障分项三类业务形态。公告仅写「重大活动保障」「网络安全保障」「重保」而未披露是网络安全保障服务还是物理安保、会务保障或设备采购的，标「保障标的待核验」并列候选。活动名称与级别、保障范围与时段、值守方式、平台功能与许可、响应时限、验收与资质一律以公告原文为准，不预设保障规模与参数，不评价保障成效，不代为选型、报价或投标。排除物理安保与安检、消防与安全生产、会务展览与票务证件、视频监控与指挥通信、网络专线与带宽、通用安防与防护设备独立采购、等保测评与渗透测试单独服务、应急演练与竞赛、日常安全托管运维及活动后勤保障。"
+default_prompt: "使用 $major-event-cyber-security-assurance-tender-opportunity-radar 查找重大活动网络安全保障采购商机，并依据公告核验保障标的、活动范围与时段、值守方式与平台许可及应急响应与验收条款。"
+examples_zh:
+  - "查全国近30天重大活动网络安全保障采购的招标公告，先看第1页。"
+  - "核验这份重大会议网络安全保障招标是否写明保障范围与时段、值守方式、平台功能与许可、应急响应时限和验收要求。"
+  - "分析近6个月重大活动网络安全保障公告的地区分布，区分保障服务、保障技术支撑与工具采购、活动总包中的保障分项，说明样本范围与限制。"
+examples_en:
+  - "Find major event cyber security assurance tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this major conference security assurance tender states the scope and period, duty arrangement, platform functions and licences, response times and acceptance."
+  - "Analyze the regional distribution of major event cyber security assurance notices over the last six months, separating assurance services, technical support and tools, and items within event contracts, and state the sample limits."
+interface:
+  display_name: "重大活动网络安全保障招投标商机雷达"
+  short_description: "发现重大活动网络安全保障采购商机，核验保障标的、活动范围与时段、值守方式与平台许可及应急响应与验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $major-event-cyber-security-assurance-tender-opportunity-radar 查找并核验重大活动网络安全保障采购商机。"
